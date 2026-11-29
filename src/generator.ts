@@ -12,7 +12,7 @@ const appTemplate: Omit<App, 'versions'> = {
   localizedDescription:
     'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
   iconURL:
-    'https://raw.githubusercontent.com/wzk112/Bilibili-NEXT/main/Assets/Bilibili-NEXT-icon.png',
+    'https://raw.githubusercontent.com/reposrcme/bilibilinext/main/assets/Bilibili-NEXT-iOS.png',
   tintColor: '#F45183',
   category: 'entertainment',
   screenshots: {
