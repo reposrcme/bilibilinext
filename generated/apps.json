@@ -25,69 +25,69 @@
       },
       "versions": [
         {
+          "version": "v1.1.14",
+          "date": "2026-11-29T16:38:46Z",
+          "subtitle": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
+          "localizedDescription": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
+          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.14/Bilibili-NEXT-0.1.11-iOS-self-sign.ipa",
+          "size": 2617547,
+          "buildVersion": "17",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Bilibili NEXT",
+      "bundleIdentifier": "com.wzk112.BilibiliNEXT.iOS.app",
+      "developerName": "wzk112",
+      "subtitle": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
+      "localizedDescription": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
+      "iconURL": "https://raw.githubusercontent.com/reposrcme/bilibilinext/main/assets/Bilibili-NEXT-iOS.png",
+      "tintColor": "#F45183",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": []
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "v1.1.13",
+          "date": "2026-11-29T15:29:51Z",
+          "subtitle": "## iPhone / iPad 0.1.10（build 15）\n\n- 缩小进度条滑块。横拖画面时，进度条会显示目标时间。松手后保持目标位置，等待跳转完成。\n- iPhone 点全屏后先完成横屏切换，再显示全屏播放器。\n- 修复评论首屏为空时无法加载下一页的问题。播放页增加「回到顶部」。\n- 宽窗口弹出键盘时保留播放和评论分栏。补上 UP 主头像，并统一评论与弹幕输入框的样式。\n- 「动态 → 视频」改用和首页一样的宫格。\n\n支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.10-iOS-self-sign.ipa` 后自行签名安装。\n\n## Mac 1.1.13（build 25）\n\n修复评论首屏为空时无法继续分页的问题。已安装可从「设置 → 关于」检查更新。DMG / ZIP 支持 Apple silicon 与 macOS 15+，使用 Apple Development 签名，未经 Developer ID 公证。\n\niPhone 和 iPad 的播放、评论及旋转已在模拟器验证。Duo 实机的完全展开、折回与底栏表现仍待复测。\n",
+          "localizedDescription": "## iPhone / iPad 0.1.10（build 15）\n\n- 缩小进度条滑块。横拖画面时，进度条会显示目标时间。松手后保持目标位置，等待跳转完成。\n- iPhone 点全屏后先完成横屏切换，再显示全屏播放器。\n- 修复评论首屏为空时无法加载下一页的问题。播放页增加「回到顶部」。\n- 宽窗口弹出键盘时保留播放和评论分栏。补上 UP 主头像，并统一评论与弹幕输入框的样式。\n- 「动态 → 视频」改用和首页一样的宫格。\n\n支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.10-iOS-self-sign.ipa` 后自行签名安装。\n\n## Mac 1.1.13（build 25）\n\n修复评论首屏为空时无法继续分页的问题。已安装可从「设置 → 关于」检查更新。DMG / ZIP 支持 Apple silicon 与 macOS 15+，使用 Apple Development 签名，未经 Developer ID 公证。\n\niPhone 和 iPad 的播放、评论及旋转已在模拟器验证。Duo 实机的完全展开、折回与底栏表现仍待复测。\n",
+          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.13/Bilibili-NEXT-0.1.10-iOS-self-sign.ipa",
+          "size": 2606366,
+          "buildVersion": "15",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Bilibili NEXT",
+      "bundleIdentifier": "com.wzk112.BilibiliNEXT.iOS.app",
+      "developerName": "wzk112",
+      "subtitle": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
+      "localizedDescription": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
+      "iconURL": "https://raw.githubusercontent.com/reposrcme/bilibilinext/main/assets/Bilibili-NEXT-iOS.png",
+      "tintColor": "#F45183",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": []
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
           "version": "v1.1.12",
           "date": "2026-11-18T17:57:38Z",
           "subtitle": "## Mac 1.1.12（build 24）\n\n- 侧栏收起和展开时，外框、选中底、文字、头像和设置使用同一过渡。收起后选中底为圆形，展开后的内外圆角也保持同心。\n- 正常高度下侧栏无需滚动；只有短窗口启用内部滚动，避免收展时出现滚动条闪烁。\n- 快速切换侧栏栏目或设置分类时，仅动画当前页，避免多个退场页面叠加。减少同步焦点更新和重复保存首页缓存。\n- 包含 1.1.11 的播放修复：长标题换行，从列表或相关推荐打开视频时先显示播放器，滚动小窗能返回顶部。保留打开/退出视频和小窗过渡。\n\nMac 支持 Apple silicon / macOS 15+。已安装可从「设置 → 关于」检查更新。DMG / ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.9（build 14）\n\n沿用上一版相同的 IPA。需要 iOS / iPadOS 26+；公开 IPA 需自行签名安装。\n",
           "localizedDescription": "## Mac 1.1.12（build 24）\n\n- 侧栏收起和展开时，外框、选中底、文字、头像和设置使用同一过渡。收起后选中底为圆形，展开后的内外圆角也保持同心。\n- 正常高度下侧栏无需滚动；只有短窗口启用内部滚动，避免收展时出现滚动条闪烁。\n- 快速切换侧栏栏目或设置分类时，仅动画当前页，避免多个退场页面叠加。减少同步焦点更新和重复保存首页缓存。\n- 包含 1.1.11 的播放修复：长标题换行，从列表或相关推荐打开视频时先显示播放器，滚动小窗能返回顶部。保留打开/退出视频和小窗过渡。\n\nMac 支持 Apple silicon / macOS 15+。已安装可从「设置 → 关于」检查更新。DMG / ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.9（build 14）\n\n沿用上一版相同的 IPA。需要 iOS / iPadOS 26+；公开 IPA 需自行签名安装。\n",
           "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.12/Bilibili-NEXT-0.1.9-iOS-self-sign.ipa",
-          "size": 2591082,
-          "buildVersion": "14",
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Bilibili NEXT",
-      "bundleIdentifier": "com.wzk112.BilibiliNEXT.iOS.app",
-      "developerName": "wzk112",
-      "subtitle": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
-      "localizedDescription": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
-      "iconURL": "https://raw.githubusercontent.com/reposrcme/bilibilinext/main/assets/Bilibili-NEXT-iOS.png",
-      "tintColor": "#F45183",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": []
-      },
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "v1.1.11",
-          "date": "2026-11-18T17:41:40Z",
-          "subtitle": "macOS 1.1.11（build 23，Apple silicon）。iPhone / iPad 继续使用 0.1.9（build 14），随附的自签 IPA 与上一版相同。\n\n- **播放页**：长标题自动换行，UP 主移到标题下方。打开新视频从播放器顶部开始，评论在下方按需加载。\n- **滚动和小窗**：快速滚到评论区后可点「回到视频」。修复切换播放器可见性时可能卡住窗口的问题，保留打开、退出和小窗过渡。\n- **Mac 界面**：统一收起／展开侧栏的选中项与外框圆角。「查看更多推荐」沿用播放页按钮样式，无推荐时收起空栏。\n\nMac 可在「设置 → 关于」检查更新，或下载下方 DMG／ZIP。iPhone／iPad 安装参见 [自签说明](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.11/IOS_INSTALL.md)。\n",
-          "localizedDescription": "macOS 1.1.11（build 23，Apple silicon）。iPhone / iPad 继续使用 0.1.9（build 14），随附的自签 IPA 与上一版相同。\n\n- **播放页**：长标题自动换行，UP 主移到标题下方。打开新视频从播放器顶部开始，评论在下方按需加载。\n- **滚动和小窗**：快速滚到评论区后可点「回到视频」。修复切换播放器可见性时可能卡住窗口的问题，保留打开、退出和小窗过渡。\n- **Mac 界面**：统一收起／展开侧栏的选中项与外框圆角。「查看更多推荐」沿用播放页按钮样式，无推荐时收起空栏。\n\nMac 可在「设置 → 关于」检查更新，或下载下方 DMG／ZIP。iPhone／iPad 安装参见 [自签说明](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.11/IOS_INSTALL.md)。\n",
-          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.11/Bilibili-NEXT-0.1.9-iOS-self-sign.ipa",
-          "size": 2591082,
-          "buildVersion": "14",
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Bilibili NEXT",
-      "bundleIdentifier": "com.wzk112.BilibiliNEXT.iOS.app",
-      "developerName": "wzk112",
-      "subtitle": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
-      "localizedDescription": "Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.",
-      "iconURL": "https://raw.githubusercontent.com/reposrcme/bilibilinext/main/assets/Bilibili-NEXT-iOS.png",
-      "tintColor": "#F45183",
-      "category": "entertainment",
-      "screenshots": {
-        "iphone": []
-      },
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "versions": [
-        {
-          "version": "v1.1.10",
-          "date": "2026-11-18T17:18:38Z",
-          "subtitle": "macOS 1.1.10（build 22，Apple silicon）；iOS / iPadOS 0.1.9 开发预览（build 14）。\n\n- **Mac 动画**：收起和展开侧栏时，右侧主内容同步移动和调整宽度，修复主内容闪现。设置分类切换淡入淡出，保留打开视频、退出播放和切换小窗的动画。\n- **Mac 界面**：统一工具栏、播放按钮和菜单的尺寸及材质。宽窗口的相关推荐放到右侧，窄窗口和宽屏播放模式下放在视频下方。\n- **加载和播放**：列表和评论区按需加载，替换封面清晰度时保留已显示图片。同一视频切分 P 时保留相关推荐和标签；修复恢复观看进度时暂停状态偶发异常。\n\nMac 可从下方下载 DMG 或 ZIP，也可以在「设置 → 关于」检查更新。iPhone / iPad 的 IPA 仍需自行签名，见 [安装说明](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.10/IOS_INSTALL.md)。\n",
-          "localizedDescription": "macOS 1.1.10（build 22，Apple silicon）；iOS / iPadOS 0.1.9 开发预览（build 14）。\n\n- **Mac 动画**：收起和展开侧栏时，右侧主内容同步移动和调整宽度，修复主内容闪现。设置分类切换淡入淡出，保留打开视频、退出播放和切换小窗的动画。\n- **Mac 界面**：统一工具栏、播放按钮和菜单的尺寸及材质。宽窗口的相关推荐放到右侧，窄窗口和宽屏播放模式下放在视频下方。\n- **加载和播放**：列表和评论区按需加载，替换封面清晰度时保留已显示图片。同一视频切分 P 时保留相关推荐和标签；修复恢复观看进度时暂停状态偶发异常。\n\nMac 可从下方下载 DMG 或 ZIP，也可以在「设置 → 关于」检查更新。iPhone / iPad 的 IPA 仍需自行签名，见 [安装说明](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.10/IOS_INSTALL.md)。\n",
-          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.10/Bilibili-NEXT-0.1.9-iOS-self-sign.ipa",
           "size": 2591082,
           "buildVersion": "14",
           "minOSVersion": "14.0"

@@ -25,13 +25,13 @@
       },
       "versions": [
         {
-          "version": "v1.1.12",
-          "date": "2026-11-18T17:57:38Z",
-          "subtitle": "## Mac 1.1.12（build 24）\n\n- 侧栏收起和展开时，外框、选中底、文字、头像和设置使用同一过渡。收起后选中底为圆形，展开后的内外圆角也保持同心。\n- 正常高度下侧栏无需滚动；只有短窗口启用内部滚动，避免收展时出现滚动条闪烁。\n- 快速切换侧栏栏目或设置分类时，仅动画当前页，避免多个退场页面叠加。减少同步焦点更新和重复保存首页缓存。\n- 包含 1.1.11 的播放修复：长标题换行，从列表或相关推荐打开视频时先显示播放器，滚动小窗能返回顶部。保留打开/退出视频和小窗过渡。\n\nMac 支持 Apple silicon / macOS 15+。已安装可从「设置 → 关于」检查更新。DMG / ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.9（build 14）\n\n沿用上一版相同的 IPA。需要 iOS / iPadOS 26+；公开 IPA 需自行签名安装。\n",
-          "localizedDescription": "## Mac 1.1.12（build 24）\n\n- 侧栏收起和展开时，外框、选中底、文字、头像和设置使用同一过渡。收起后选中底为圆形，展开后的内外圆角也保持同心。\n- 正常高度下侧栏无需滚动；只有短窗口启用内部滚动，避免收展时出现滚动条闪烁。\n- 快速切换侧栏栏目或设置分类时，仅动画当前页，避免多个退场页面叠加。减少同步焦点更新和重复保存首页缓存。\n- 包含 1.1.11 的播放修复：长标题换行，从列表或相关推荐打开视频时先显示播放器，滚动小窗能返回顶部。保留打开/退出视频和小窗过渡。\n\nMac 支持 Apple silicon / macOS 15+。已安装可从「设置 → 关于」检查更新。DMG / ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.9（build 14）\n\n沿用上一版相同的 IPA。需要 iOS / iPadOS 26+；公开 IPA 需自行签名安装。\n",
-          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.12/Bilibili-NEXT-0.1.9-iOS-self-sign.ipa",
-          "size": 2591082,
-          "buildVersion": "14",
+          "version": "v1.1.14",
+          "date": "2026-11-29T16:38:46Z",
+          "subtitle": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
+          "localizedDescription": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
+          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.14/Bilibili-NEXT-0.1.11-iOS-self-sign.ipa",
+          "size": 2617547,
+          "buildVersion": "17",
           "minOSVersion": "14.0"
         }
       ]
