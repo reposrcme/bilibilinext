@@ -1,7 +1,7 @@
 import type { Releases } from './types'
 
 export const fetchReleases = async () => {
-  const url = 'https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases'
+  const url = 'https://api.github.com/repos/wzk112/Bilibili-NEXT/releases'
 
   const response = await fetch(url)
   if (!response.ok) {
