@@ -2,7 +2,6 @@
 
 [![License][license-src]][license-href]
 
----
 ## Credits
 
 This project is derived from the [original work](https://github.com/maxchang3/ani-altstore-source) by
