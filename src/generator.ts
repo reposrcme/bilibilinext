@@ -7,8 +7,10 @@ const appTemplate: Omit<App, 'versions'> = {
   name: 'Bilibili NEXT',
   bundleIdentifier: 'com.wzk112.BilibiliNEXT.iOS.app',
   developerName: 'wzk112',
-  subtitle: 'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
-  localizedDescription: 'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
+  subtitle:
+    'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
+  localizedDescription:
+    'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
   iconURL:
     'https://raw.githubusercontent.com/wzk112/Bilibili-NEXT/main/Assets/Bilibili-NEXT-icon.png',
   tintColor: '#F45183',
