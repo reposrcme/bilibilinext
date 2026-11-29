@@ -8,7 +8,7 @@ const writeSource = async (outputPath: string, source: Source) => {
   console.log(`包含 ${source.apps.length} 个版本`)
 }
 
-console.log('正在生成 PiliPlus AltStore source...')
+console.log('正在生成 Bilibili NEXT AltStore source...')
 
 const source = await generateSource(3)
 await writeSource('generated/apps.json', source)
