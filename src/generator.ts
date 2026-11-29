@@ -4,22 +4,17 @@ import type { App, Source, SourceVersion } from './types'
 import { updateToSourceVersion } from './utils'
 
 const appTemplate: Omit<App, 'versions'> = {
-  name: 'PiliPlus',
-  bundleIdentifier: 'com.example.piliplus',
-  developerName: 'bggRGjQaUbCoE',
-  subtitle: '使用Flutter开发的BiliBili第三方客户端',
-  localizedDescription: '使用Flutter开发的BiliBili第三方客户端',
+  name: 'Bilibili NEXT',
+  bundleIdentifier: 'com.wzk112.BilibiliNEXT.iOS.app',
+  developerName: 'wzk112',
+  subtitle: 'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
+  localizedDescription: 'Native macOS Bilibili client with Liquid Glass, AVPlayer, danmaku and offline downloads.',
   iconURL:
-    'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/images/logo/logo.png',
-  tintColor: '#5cb67b',
+    'https://raw.githubusercontent.com/wzk112/Bilibili-NEXT/main/Assets/Bilibili-NEXT-icon.png',
+  tintColor: '#F45183',
   category: 'entertainment',
   screenshots: {
-    iphone: [
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/510shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/174shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/850shots_so.png',
-      'https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/main_screen.png',
-    ],
+    iphone: [],
   },
   appPermissions: {
     entitlements: [],
@@ -72,9 +67,9 @@ export const generateSource = async (versionCount: number): Promise<Source> => {
   }))
 
   const source: Source = {
-    name: 'PiliPlus Source',
+    name: 'Bilibili NEXT Source',
     iconURL: appTemplate.iconURL,
-    website: 'https://github.com/bggRGjQaUbCoE/PiliPlus',
+    website: 'https://github.com/wzk112/Bilibili-NEXT',
     tintColor: appTemplate.tintColor,
     featuredApps: [appTemplate.bundleIdentifier],
     apps: [...apps],
