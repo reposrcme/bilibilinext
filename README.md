@@ -7,8 +7,6 @@
 This project is derived from the [original work](https://github.com/maxchang3/ani-altstore-source) by
 [maxchang3](https://github.com/maxchang3).
 
-Adapted for [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) and independently maintained by [ankhyk](https://github.com/ankhyk).
-
 ## LICENSE
 
 [MIT](./LICENSE) License
