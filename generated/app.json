@@ -25,13 +25,13 @@
       },
       "versions": [
         {
-          "version": "v1.1.14",
-          "date": "2026-11-29T16:38:46Z",
-          "subtitle": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
-          "localizedDescription": "## Mac 1.1.14（build 26）\n\n- 修复带特殊字符的评论游标编码，避免加载下一页时签名校验失败。服务端签名密钥变更时，会自动重试这次分页请求。\n\nMac 安装包支持 Apple silicon 和 macOS 15+。已安装的用户可在「设置 → 关于」检查更新。DMG 和 ZIP 使用 Apple Development 签名，未经 Developer ID 公证。\n\n## iPhone / iPad 0.1.11（build 17）\n\n- 修复暂停后切到后台再返回时的播放恢复。返回保持暂停和原进度，点继续播放时恢复音频会话。缓冲重试会重新计时。\n- 同步修复评论分页。\n- 全屏长按加速时保持已显示的控件，松手后可继续操作。\n- iPad 横屏看竖版视频时，视频保留原比例，进度条和播放按钮使用更宽的区域。\n\n移动端支持 iOS / iPadOS 26+。下载 `Bilibili-NEXT-0.1.11-iOS-self-sign.ipa` 后自行签名安装。\n",
-          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.14/Bilibili-NEXT-0.1.11-iOS-self-sign.ipa",
-          "size": 2617547,
-          "buildVersion": "17",
+          "version": "v1.1.17",
+          "date": "2026-12-26T20:27:40Z",
+          "subtitle": "## 手机和平板播放体验\n\n- 在视频画面上滑即可进入全屏，控制条隐藏时也能用。在全屏画面**中间下滑**退出，两侧仍可调节亮度和音量。\n- 推荐、热门和分区列表可以滚到顶部栏和迷你播放器背后。滚到底时，最后一排视频和“加载更多”能完整露出。\n- Duo 展开横屏时，首层播放页把收起和播放详情按钮移到视频标题旁，给视频和评论留出更多高度。展开后旋转屏幕不再自动进入全屏。\n- iPad 播放页合并两排工具栏。窄窗口中，点放大镜即可搜索。\n\n感谢 [#31](https://github.com/wzk112/Bilibili-NEXT/issues/31#issuecomment-8101176291) 提供真机截图。已在 iPhone、iPad 模拟器和三种 Duo 窗口尺寸下检查布局。Duo 真机上的折叠切换和系统侧栏仍待复测。\n\n## 下载与更新\n\n- **iPhone / iPad 0.1.14（build 20）** 支持 iOS / iPadOS 26 及以上版本。下载 [自签 IPA](https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.17/Bilibili-NEXT-0.1.14-iOS-self-sign.ipa)，按照[安装指南](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.17/IOS_INSTALL.md)签名。覆盖更新时请沿用原签名身份和 Bundle ID。\n- **Mac 1.1.17（build 29）** 同步更新应用内说明，播放行为沿用 1.1.16。支持 Apple silicon 和 macOS 15 及以上版本。可在“设置 → 关于”检查更新，首次安装可下载 DMG。应用使用 Apple Development 签名，尚未进行 Developer ID 公证。\n\n[完整更新日志](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.17/CHANGELOG.md)\n",
+          "localizedDescription": "## 手机和平板播放体验\n\n- 在视频画面上滑即可进入全屏，控制条隐藏时也能用。在全屏画面**中间下滑**退出，两侧仍可调节亮度和音量。\n- 推荐、热门和分区列表可以滚到顶部栏和迷你播放器背后。滚到底时，最后一排视频和“加载更多”能完整露出。\n- Duo 展开横屏时，首层播放页把收起和播放详情按钮移到视频标题旁，给视频和评论留出更多高度。展开后旋转屏幕不再自动进入全屏。\n- iPad 播放页合并两排工具栏。窄窗口中，点放大镜即可搜索。\n\n感谢 [#31](https://github.com/wzk112/Bilibili-NEXT/issues/31#issuecomment-8101176291) 提供真机截图。已在 iPhone、iPad 模拟器和三种 Duo 窗口尺寸下检查布局。Duo 真机上的折叠切换和系统侧栏仍待复测。\n\n## 下载与更新\n\n- **iPhone / iPad 0.1.14（build 20）** 支持 iOS / iPadOS 26 及以上版本。下载 [自签 IPA](https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.17/Bilibili-NEXT-0.1.14-iOS-self-sign.ipa)，按照[安装指南](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.17/IOS_INSTALL.md)签名。覆盖更新时请沿用原签名身份和 Bundle ID。\n- **Mac 1.1.17（build 29）** 同步更新应用内说明，播放行为沿用 1.1.16。支持 Apple silicon 和 macOS 15 及以上版本。可在“设置 → 关于”检查更新，首次安装可下载 DMG。应用使用 Apple Development 签名，尚未进行 Developer ID 公证。\n\n[完整更新日志](https://github.com/wzk112/Bilibili-NEXT/blob/v1.1.17/CHANGELOG.md)\n",
+          "downloadURL": "https://github.com/wzk112/Bilibili-NEXT/releases/download/v1.1.17/Bilibili-NEXT-0.1.14-iOS-self-sign.ipa",
+          "size": 2713284,
+          "buildVersion": "20",
           "minOSVersion": "14.0"
         }
       ]
